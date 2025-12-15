@@ -1,0 +1,104 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  border-radius: 8px;
+  margin: 10px auto; /* center horizontally */
+  font-family: "Inter", sans-serif;
+  max-width: 700px;
+  width: calc(100% - 32px);
+}
+
+.banner-icon {
+  font-size: 20px;
+  margin-right: 10px;
+  margin-top: 2px;
+}
+
+.banner-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center text horizontally */
+  text-align: center;
+}
+
+.banner-title {
+  font-weight: 600;
+  font-size: 16px;
+  margin: 0;
+}
+
+.banner-message {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Make icon and text sit nicely together on small screens */
+.banner-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 480px) {
+  .banner {
+    padding: 12px;
+    max-width: 100%;
+  }
+
+  .banner-title {
+    font-size: 15px;
+  }
+
+  .banner-message {
+    font-size: 13px;
+  }
+}
+
+/* === VARIANTS === */
+
+/* SUCCESS */
+.success {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+/* WARNING */
+.warning {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+/* ERROR */
+.error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* NEUTRAL */
+.neutral {
+  background-color: #e0e7ff;
+  color: #1e3a8a;
+}
+
+/* === MULTILINE === */
+.multiline {
+  align-items: flex-start;
+}
+
+/* === SINGLELINE === */
+.singleline {
+  align-items: center;
+}
+
+.singleline .banner-message {
+  display: none;
+}
+
+/* === Hover animation (optional) === */
+.banner:hover {
+  transform: scale(1.01);
+  transition: 0.2s ease;
+}

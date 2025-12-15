@@ -1,0 +1,48 @@
+.card {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 60px 30px 40px 30px;
+  width: 300px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  color: #374151;
+  transition: all 0.3s ease;
+}
+
+/* Icon container (floating) */
+.card-icon {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #3b82f6; /* blue */
+  color: white;
+  font-size: 24px;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.3);
+}
+
+/* Title */
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.card-description {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}

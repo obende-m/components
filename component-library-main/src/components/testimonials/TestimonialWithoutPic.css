@@ -1,0 +1,32 @@
+.testimonial-no-pic {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+.testimonial-logo {
+  width: 60px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.quote {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.name {
+  font-weight: bold;
+  color: #000;
+}
+
+.title {
+  font-size: 0.9rem;
+  color: #666;
+}
